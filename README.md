@@ -1,6 +1,6 @@
 # Qingxu Yang — 学术个人主页
 
-这是当前网站第 3 版的完整可维护源码，已整理为可直接上传到 GitHub 的结构。内容包含 Home、Research、Teaching、CV 四页、样式和图标；侧栏没有 CV 下载入口，CV 页的 Download CV 指向暂不存在的文件，点击后进入 404 页面，不包含 PDF 文件。网站使用静态 HTML/CSS；Abstract 采用浏览器原生展开功能，没有服务器、数据库或运行时依赖。Python 3 只用于修改内容后重新生成页面，不需要安装第三方包。
+这是当前网站第 3 版的完整可维护源码，已整理为可直接上传到 GitHub 的结构。内容包含 Home、Research、Teaching、CV 四页、样式和图标；侧栏没有 CV 下载入口，CV 页的 Download CV 指向暂不存在的 CV 文件，点击后进入 404 页面。网站使用静态 HTML/CSS；Abstract 采用浏览器原生展开功能，没有服务器、数据库或运行时依赖。Python 3 只用于修改内容后重新生成页面，不需要安装第三方包。
 
 ## 第一次发布到 GitHub Pages
 

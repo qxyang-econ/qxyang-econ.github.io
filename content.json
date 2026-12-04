@@ -1,6 +1,18 @@
 {
   "working_papers": [
     {
+      "id": "ai-reviewers",
+      "title": "The Impact of AI Reviewers on Reviewer Reliability and Publication Decisions",
+      "coauthors": "Magnus Johannesson, Hao Ma, and Zibo Zhao",
+      "links": [
+        [
+          "Paper",
+          "ai-in-peer-review-preprint.pdf"
+        ]
+      ],
+      "abstract": "Peer review plays a central role in disseminating scientific findings and shaping researchers’ careers. However, peer review is costly, and limited reviewer reliability introduces randomness into editorial decisions. AI tools may reduce the costs of peer review but their effects on publication outcomes remain unclear. We classify approximately 200,000 reviews of 53,000 manuscripts from a leading computer science conference as human-written, AI-generated, or AI-assisted. The share of AI-generated and AI-assisted reviews rose sharply from 12.8% in ICLR 2025 to 36.0% in ICLR 2026. We find that AI-assisted reviews do not differ substantially from human-written reviews, whereas AI-generated reviews provide less reliable publication recommendations, assign inflated manuscript ratings, and are associated with a higher likelihood of publication. These findings suggest that AI-generated reviews have adversely affected the publication process in our setting. However, caution is warranted in generalizing across disciplines and time. The quality of AI-generated reviews may improve over time and AI tools may prove useful for evaluating specific aspects of manuscripts as a complement to human judgment."
+    },
+    {
       "id": "medals",
       "title": "Medals and Mindsets: How Women’s Olympic Competitiveness Advances Gender Equality",
       "coauthors": "Heng Chen",
@@ -115,12 +127,6 @@
     }
   ],
   "work_in_progress": [
-    {
-      "id": "ai-reviewers",
-      "title": "The Impact of AI Reviewers on Reviewer Reliability and Publication Decisions",
-      "coauthors": "Magnus Johannesson, Hao Ma, and Zibo Zhao",
-      "links": []
-    },
     {
       "id": "divorce",
       "title": "Do Divorce Costs Affect Abortion Decisions? Evidence from China’s Family Law Reform",
